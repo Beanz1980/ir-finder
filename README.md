@@ -8,6 +8,14 @@ Lets the user sweep IR signals, narrow down the correct one, and save it to a ne
 or the last one you saved to. There are 6 findable buttons for one device: Power, Mute, Vol+, Vol-,
 Channel+, and Channel-.
 
+## Screenshots
+
+<p>
+  <img src="images/menu.png" width="200" alt="Button menu">
+  <img src="images/react.png" width="200" alt="Asking if the device reacted">
+  <img src="images/save.png" width="200" alt="Save options">
+</p>
+
 ## Install
 
 ### From Release:
