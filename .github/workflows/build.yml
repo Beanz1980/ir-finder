@@ -1,0 +1,37 @@
+
+name: Build IR Finder
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build Flipper Zero App
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build IR Finder
+        uses: flipperdevices/flipperzero-ufbt-action@v0.1
+        id: build
+        with:
+          sdk-channel: release
+
+      - name: Upload FAP build
+        uses: actions/upload-artifact@v4
+        with:
+          name: IR-Finder
+          path: ${{ steps.build.outputs.fap-artifacts }}
+          if-no-files-found: error
+          retention-days: 30
