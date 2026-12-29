@@ -11,9 +11,9 @@ Channel+, and Channel-.
 ## Screenshots
 
 <p>
-  <img src="ir-finder/Images/menu.png" width="200" alt="Button menu">
-  <img src="ir-finder/Images/react.png" width="200" alt="Asking if the device reacted">
-  <img src="ir-finder/Images/save.png" width="200" alt="Save options">
+  <img src="Images/menu.png" width="200" alt="Button menu">
+  <img src="Images/react.png" width="200" alt="Asking if the device reacted">
+  <img src="Images/save.png" width="200" alt="Save options">
 </p>
 
 ## Install
