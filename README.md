@@ -20,7 +20,7 @@ Channel+, and Channel-.
 
 ### From Release:
 
-1. Download `ir_finder.fap` from the [latest release](https://github.com/Beanz1980/ir_finder/releases/latest)
+1. Download `ir_finder.fap` from the [latest release](https://github.com/Beanz1980/ir-finder/releases/tag/1.0)
 2. Copy it to `/apps/Infrared` via qFlipper or an SD card reader
 3. Open through **Apps → Infrared → IR Finder**
 
